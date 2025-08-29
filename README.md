@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HTML
 
 A modern HTML project utilizing Tailwind CSS for building responsive web applications with minimal setup.
@@ -80,3 +81,6 @@ The app is built with responsive design using Tailwind CSS breakpoints:
 - Powered by HTML and Tailwind CSS
 
 Built with ❤️ on Rocket.new
+=======
+# JBS-Elite-Real-Estate-Platform
+>>>>>>> ac68b44b72f391712f8ca69acb4c371953bfeb3a
